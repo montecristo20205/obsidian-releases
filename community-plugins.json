@@ -77502,5 +77502,12 @@
     "author": "dreamyskyline",
     "description": "Links that wait for sync. A sync-open link to a note that has not reached this device yet opens it the moment it arrives, instead of failing with File not found. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "abhaymettu/obsidian-sync-open"
+  },
+  {
+    "id": "paragraph-links",
+    "name": "Paragraph Links",
+    "author": "montecristo20205",
+    "description": "Create two-way links between paragraphs in the same note, via a small icon next to each paragraph.",
+    "repo": "montecristo20205/obsidian_extension"
   }
 ]
